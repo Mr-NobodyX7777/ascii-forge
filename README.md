@@ -1,6 +1,76 @@
 # ASCII Forge (local web app)
 
 [![CI](https://github.com/Mr-NobodyX7777/ascii-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/Mr-NobodyX7777/ascii-forge/actions/workflows/ci.yml)
+<br>
+## Demo
+
+https://github.com/user-attachments/assets/f115e3a5-51a0-4245-826d-3ee0e2ce8d3f
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/01-image-studio-home.png" alt="Image Studio" width="400"><br>
+      <b>Image Studio</b><br>
+      <sub>Pick a picture, tune the characters and colours, preview, print.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/03-image-result-before-after.png" alt="Image result with before/after slider" width="400"><br>
+      <b>Before / After Slider</b><br>
+      <sub>On the result page, with PNG, TXT and comparison downloads.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/04-style-gallery.png" alt="Style gallery" width="400"><br>
+      <b>Styles</b><br>
+      <sub>Full RGB, classic monochrome, matrix, green terminal and custom palettes.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/05-colour-studio-palette.png" alt="Colour Studio" width="400"><br>
+      <b>Colour Studio</b><br>
+      <sub>Palettes, brightness, contrast and saturation.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/06-video-studio-progress.png" alt="Video Studio progress" width="400"><br>
+      <b>Video Studio (Progress)</b><br>
+      <sub>Live conversion progress tracking.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/07-video-studio-result.png" alt="Video Studio result" width="400"><br>
+      <b>Video Studio (Result)</b><br>
+      <sub>Playable ASCII video with the original audio.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/11-video-frames.png" alt="Frames from the ASCII video" width="400"><br>
+      <b>Video Frames</b><br>
+      <sub>Frames from the finished video (with optional audio waveform strip).</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/08-gif-studio-result.png" alt="GIF Studio" width="400"><br>
+      <b>GIF Studio</b><br>
+      <sub>Convert and preview animated ASCII GIFs.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/09-project-manager.png" alt="Project Manager" width="400"><br>
+      <b>Project Manager</b><br>
+      <sub>Saved projects, history, and auto clean-up.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/10-mobile-view.png" alt="Mobile layout" width="180"><br>
+      <b>Mobile Layout</b><br>
+      <sub>Works smoothly on a phone-sized window too.</sub>
+    </td>
+  </tr>
+</table>
+
 
 Turn images, GIFs and videos into ASCII art in your browser. It runs as a small
 web server on your own machine, so nothing is uploaded anywhere.
