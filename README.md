@@ -77,11 +77,9 @@ web server on your own machine, so nothing is uploaded anywhere.
 
 ## Run it
 
-```
-python3 app.py
-```
+open app.py and run it
 
-Then open **http://127.0.0.1:5000**. That's it.
+once it's running open **http://127.0.0.1:5000**. That's it.
 
 On the first run it sets itself up: it creates a private `.venv` folder next to `app.py`,
 installs everything it needs there (OpenCV, Pillow, Flask, yt-dlp, a bundled ffmpeg and a
